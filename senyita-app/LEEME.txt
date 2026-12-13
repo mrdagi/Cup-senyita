@@ -1,0 +1,12 @@
+SENYITA CUP - Gestor de torneos (app instalable)
+
+1) Sube TODA esta carpeta a un hosting con https (gratis):
+   - Netlify Drop: entra a app.netlify.com/drop y arrastra la carpeta.
+   - o GitHub Pages / Cloudflare Pages.
+2) Abre el enlace en el celular:
+   - Android (Chrome): menu ⋮ > "Instalar app".
+   - iPhone (Safari): Compartir > "Añadir a pantalla de inicio".
+3) Funciona sin internet despues de la primera carga.
+
+Los datos se guardan en el celular donde los uses (localStorage).
+Usa "Copiar respaldo" / "Importar respaldo" para pasarlos a otro dispositivo.
